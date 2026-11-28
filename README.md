@@ -38,7 +38,7 @@ Fork → enable Actions → clone → edit `public/index.php` + `src/validate.ph
 ## Run the tests locally
 ```bash
 composer install --working-dir=tests   # first time only (installs PHPUnit)
-./run_tests.sh                          # starts php -S, runs unit + HTTP tests
+ ./run_tests.sh                          # starts php -S, runs unit + HTTP tests
 ```
 
 ## Rules
